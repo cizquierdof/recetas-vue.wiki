@@ -1,0 +1,1 @@
+![Ciclo de vida de una Instancia de Vue](https://es.vuejs.org/images/lifecycle.png)
