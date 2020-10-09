@@ -1,1 +1,1 @@
-Welcome to the recetas-vue wiki!
+Esquemas y apuntes básicos sobre Vue.js versión 2
